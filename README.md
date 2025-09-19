@@ -1,4 +1,3 @@
-Here’s a neat **README.md** for your Cobra-based CLI project, including all commands, subcommands, flags, and usage examples:
 
 ---
 
@@ -233,3 +232,4 @@ mycli category delete --id 1
 ⚡ Built with Go + Cobra
 
 ---
+
